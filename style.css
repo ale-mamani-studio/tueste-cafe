@@ -1,0 +1,355 @@
+/* ============================================================
+   TUESTE — Café de especialidad (Responsive Mobile-First)
+   ============================================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px; /* Base para que 1rem = 16px */
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #fdf6ec;
+    color: #3b2a1a;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ---------- HEADER (Base móvil) ---------- */
+
+.header {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+}
+
+.logo {
+    font-size: 1.75rem; /* 28px */
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #9a3412;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 24px;
+}
+
+.menu a {
+    font-size: 1rem; /* 16px */
+}
+
+/* ---------- HERO (Base móvil) ---------- */
+
+.hero {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    padding: 24px;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    display: block;
+    border-radius: 24px;
+}
+
+.hero-texto {
+    width: 100%;
+    max-width: 640px;
+}
+
+h1 {
+    font-size: 2.5rem; /* 40px en celular */
+    line-height: 1.15;
+    color: #9a3412;
+}
+
+.hero-texto p {
+    font-size: 1.125rem; /* 18px */
+    line-height: 1.5;
+    margin-top: 16px;
+    color: #6b4f3a;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 16px 36px;
+    background-color: #9a3412;
+    color: #fdf6ec;
+    font-size: 1.125rem; /* 18px */
+    font-weight: bold;
+    border-radius: 999px;
+}
+
+/* ---------- CARTA (Base móvil) ---------- */
+
+.carta {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 56px 24px;
+}
+
+.carta h2 {
+    font-size: 2.25rem; /* 36px */
+    text-align: center;
+    margin-bottom: 32px;
+    color: #9a3412;
+}
+
+.productos {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.producto {
+    width: 100%;
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(59, 42, 26, 0.08);
+}
+
+.producto h3 {
+    font-size: 1.5rem; /* 24px */
+    margin-bottom: 8px;
+}
+
+.producto p {
+    font-size: 1rem; /* 16px */
+    line-height: 1.5;
+    color: #6b4f3a;
+}
+
+.producto .precio {
+    font-size: 1.75rem; /* 28px */
+    font-weight: bold;
+    margin-top: 16px;
+    color: #9a3412;
+}
+
+/* ---------- HORARIO Y UBICACIÓN (Base móvil) ---------- */
+
+.info {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0 24px 56px;
+}
+
+.info-box {
+    width: 100%;
+    min-height: 220px; /* Piso elástico: crece si el texto ocupa más líneas */
+    padding: 32px 24px;
+    background-color: #3b2a1a;
+    color: #fdf6ec;
+    border-radius: 16px;
+}
+
+.info-box h2 {
+    font-size: 2rem; /* 32px */
+    margin-bottom: 16px;
+    color: #fdba74;
+}
+
+.info-box p {
+    font-size: 1.0625rem; /* 17px */
+    line-height: 1.65;
+}
+
+/* ---------- OPINIÓN (Base móvil) ---------- */
+
+.opinion {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 56px 24px;
+    text-align: center;
+    background-color: #fff7ed;
+}
+
+.opinion blockquote {
+    font-size: 1.75rem; /* 28px */
+    line-height: 1.35;
+    font-style: italic;
+    color: #9a3412;
+}
+
+.opinion cite {
+    display: block;
+    font-size: 1.0625rem; /* 17px */
+    font-style: normal;
+    margin-top: 20px;
+    color: #6b4f3a;
+}
+
+/* ---------- FOOTER (Base móvil) ---------- */
+
+.footer {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 32px 24px;
+    border-top: 1px solid #e7d5c0;
+    text-align: center;
+}
+
+.footer-brand {
+    font-size: 1rem; /* 16px */
+    color: #6b4f3a;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 24px;
+}
+
+.footer-links a {
+    font-size: 1rem; /* 16px */
+}
+
+/* ============================================================
+   TABLET Y ESCRITORIO (desde 768px en adelante)
+   ============================================================ */
+
+@media (min-width: 768px) {
+    .header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 24px 48px;
+    }
+
+    .logo {
+        font-size: 1.875rem; /* 30px */
+    }
+
+    .menu {
+        gap: 36px;
+    }
+
+    .menu a {
+        font-size: 1.125rem; /* 18px */
+    }
+
+    .hero {
+        flex-direction: row;
+        gap: 48px;
+        padding: 48px;
+    }
+
+    .hero-img {
+        width: 45%;
+        max-width: 520px;
+    }
+
+    .hero-texto {
+        width: 55%;
+    }
+
+    h1 {
+        font-size: 4rem; /* 64px */
+        line-height: 1.1;
+    }
+
+    .hero-texto p {
+        font-size: 1.375rem; /* 22px */
+    }
+
+    /* El hover del botón solo existe dentro de la media query */
+    .boton:hover {
+        background-color: #7c2d12;
+    }
+
+    .carta {
+        padding: 80px 48px;
+    }
+
+    .carta h2 {
+        font-size: 3rem; /* 48px */
+        margin-bottom: 48px;
+    }
+
+    /* Dos filas de dos productos */
+    .productos {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 24px;
+    }
+
+    .producto {
+        width: 48%;
+        padding: 28px;
+    }
+
+    .info {
+        flex-direction: row;
+        gap: 48px;
+        padding: 0 48px 80px;
+    }
+
+    .info-box {
+        width: 50%;
+        padding: 40px;
+    }
+
+    .info-box h2 {
+        font-size: 2.25rem; /* 36px */
+    }
+
+    .info-box p {
+        font-size: 1.125rem; /* 18px */
+    }
+
+    .opinion {
+        padding: 80px 12%;
+    }
+
+    .opinion blockquote {
+        font-size: 2.5rem; /* 40px */
+    }
+
+    .footer {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 40px 48px;
+        text-align: left;
+    }
+
+    .footer-links {
+        gap: 32px;
+    }
+}
